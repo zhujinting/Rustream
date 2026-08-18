@@ -1,0 +1,30 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20251219134028
+用户名: ZJT\31895
+RunAs 用户: ZJT\31895
+配置名称: 
+计算机: ZJT (Microsoft Windows NT 10.0.26220.0)
+主机应用程序: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\31895\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+进程 ID: 24364
+PSVersion: 5.1.26100.6780
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.6780
+BuildVersion: 10.0.26100.6780
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+已启动脚本，输出文件为 C:\Codes\Codes\Codes\udp_test_transcript.txt
+PS C:\Codes\Codes\Codes> $env:GAMETEST_RX_BIND="0.0.0.0:5000"; $rxProc = Start-Process -FilePath "C:\Codes\Codes\Codes\GameTestReceiver\x64\Release\GameTestReceiver.exe" -WorkingDirectory "C:\Codes\Codes\Codes\GameTestReceiver\x64\Release" -NoNewWindow -PassThru; "Receiver PID=$($rxProc.Id)"
+Receiver PID=33604
+PS C:\Codes\Codes\Codes> $env:GAMETEST_UDP_TARGET="127.0.0.1:5000"; $txProc = Start-Process -FilePath "C:\Codes\Codes\Codes\GameTest\x64\Release\GameTest.exe" -WorkingDirectory "C:\Codes\Codes\Codes\GameTest\x64\Release" -NoNewWindow -PassThru; "Sender PID=$($txProc.Id)"; Start-Sleep -Seconds 12; if (!$txProc.HasExited) { Stop-Process -Id $txProc.Id; "Sender stopped after timed run" }
+Sender PID=19240
+Sender stopped after timed run
+PS C:\Codes\Codes\Codes> if ($rxProc -and !$rxProc.HasExited) { Stop-Process -Id $rxProc.Id }
+PS C:\Codes\Codes\Codes> Stop-Transcript
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20251219134133
+**********************

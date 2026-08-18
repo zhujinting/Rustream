@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GameTest/GameTest.vcxproj" Id="29b1f655-d9c5-4046-81ab-01a23f44e1d2" />
+  <Project Path="GameTestReceiver/GameTestReceiver.vcxproj" Id="5a3e1f0d-4d91-4bc4-8851-598b825ad2d9" />
+  <Project Path="DecodeTool/DecodeTool.vcxproj" Id="6eafed3b-2e42-4f65-a6e7-7f9dbb12a6a4" />
+  <Project Path="GameLoopTest/GameLoopTest.vcxproj" Id="a0f0a2b7-1414-4aa0-8cf0-e7c4e1850ff3" />
+</Solution>

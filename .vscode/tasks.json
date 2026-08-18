@@ -1,0 +1,30 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build GameTestReceiver",
+			"type": "shell",
+			"command": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe"
+		},
+		{
+			"label": "Build GameTestReceiver Release x64",
+			"type": "shell",
+			"command": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe GameTestReceiver\\GameTestReceiver.vcxproj /p:Configuration=Release /p:Platform=x64"
+		},
+		{
+			"label": "Build GameTestReceiver Release x64",
+			"type": "shell",
+			"command": "\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" GameTestReceiver\\GameTestReceiver.vcxproj /p:Configuration=Release /p:Platform=x64"
+		},
+		{
+			"label": "Build GameTest Release x64",
+			"type": "shell",
+			"command": "\"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" GameTest\\GameTest.vcxproj /p:Configuration=Release /p:Platform=x64"
+		},
+		{
+			"label": "Build GameTestReceiver Release x64",
+			"type": "shell",
+			"command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe\" GameTestReceiver\\GameTestReceiver.vcxproj /p:Configuration=Release /p:Platform=x64"
+		}
+	]
+}

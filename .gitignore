@@ -1,0 +1,42 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+**/x64/
+**/Debug/
+**/Release/
+*.obj
+*.o
+*.iobj
+*.ipdb
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Logs and temporary files
+*.log
+*.err
+*.tmp
+
+# Capture/media artifacts
+*.av1
+*.h264
+*.hevc
+*.yuv
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc

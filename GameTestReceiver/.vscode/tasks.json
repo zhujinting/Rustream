@@ -1,0 +1,20 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build GameTestReceiver",
+			"type": "shell",
+			"command": "msbuild"
+		},
+		{
+			"label": "Build GameTestReceiver",
+			"type": "shell",
+			"command": "msbuild",
+			"args": [
+				"GameTestReceiver.vcxproj",
+				"/p:Configuration=Release",
+				"/p:Platform=x64"
+			]
+		}
+	]
+}

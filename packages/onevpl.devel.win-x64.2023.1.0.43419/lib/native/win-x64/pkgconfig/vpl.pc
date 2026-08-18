@@ -1,0 +1,13 @@
+prefix=${pcfiledir}/../../
+libdir=${pcfiledir}/../
+includedir=${pcfiledir}/../../include
+
+# oneAPI Video Processing Library (oneVPL)
+Name: oneVPL
+Description: oneAPI Video Processing Library
+Version: 2.7
+URL: https://software.intel.com/content/www/us/en/develop/tools/oneapi/components/onevpl.html
+
+Libs: -L${libdir} -lvpl    
+Libs.private: 
+Cflags: -I${includedir} -I${includedir}/vpl
